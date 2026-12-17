@@ -34,3 +34,48 @@ This project focuses on analysing student academic performance using Python and 
 
 ## Objective
 To understand student academic performance through data analysis and visualisation using Python libraries.
+
+## Dataset Information
+
+The project uses a student academic performance dataset stored in a CSV file named `Student_data.csv`.
+
+The dataset contains student records with the following information:
+- Student names
+- Subject-wise marks (Maths, Science, English)
+- Other student performance attributes included in the dataset
+
+The dataset is used to perform data analysis, calculate average marks, categorise students into grades, and identify students who need improvement.
+
+## Installation Instructions
+
+Follow these steps to run the project on your system.
+
+**1. Clone the repository**
+
+```bash
+git clone https://github.com/madhuragarpaalliwar/Student_performance_Analysis.git
+```
+
+**2. Open the project folder**
+
+```bash
+cd Student_performance_Analysis
+```
+
+**3. Install the required libraries**
+
+```bash
+pip install -r requirements.txt
+```
+
+**4. Launch Jupyter Notebook**
+
+```bash
+jupyter notebook
+```
+
+**5. Open the notebook**
+
+Open `student_analysis.ipynb` and run the cells.
+
+**Note:** Make sure `Student_data.csv` and the notebook are in the same folder before running the analysis.
